@@ -221,12 +221,12 @@ export default function SettingsPage() {
     const info: Record<ApiKeyService, { description: string; url: string; urlLabel: string }> = {
       supadata: {
         description: "Fetch YouTube transcripts with timestamps",
-        url: "https://supadata.ai/?ref=devrico003",
+        url: "https://supadata.ai/",
         urlLabel: "supadata.ai"
       },
       zai: {
         description: "GLM-4.7 model - Coding Plan or API Credit Mode",
-        url: "https://z.ai/subscribe?ic=D7NHC27OHD",
+        url: "https://z.ai/",
         urlLabel: "z.ai"
       }
     }

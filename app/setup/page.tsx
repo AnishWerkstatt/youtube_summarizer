@@ -227,21 +227,19 @@ export default function SetupWizard() {
                     {steps.map((step, index) => (
                       <div key={step.number} className="flex items-center">
                         <div
-                          className={`flex items-center justify-center w-8 h-8 rounded-full text-sm font-medium transition-colors ${
-                            currentStep === step.number
+                          className={`flex items-center justify-center w-8 h-8 rounded-full text-sm font-medium transition-colors ${currentStep === step.number
                               ? "bg-gradient-to-r from-accent-primary to-accent-secondary text-white"
                               : currentStep > step.number
-                              ? "bg-accent-primary/20 text-accent-primary"
-                              : "bg-slate-100 text-slate-400"
-                          }`}
+                                ? "bg-accent-primary/20 text-accent-primary"
+                                : "bg-slate-100 text-slate-400"
+                            }`}
                         >
                           {step.number}
                         </div>
                         {index < steps.length - 1 && (
                           <div
-                            className={`w-8 h-0.5 mx-1 transition-colors ${
-                              currentStep > step.number ? "bg-accent-primary" : "bg-slate-200"
-                            }`}
+                            className={`w-8 h-0.5 mx-1 transition-colors ${currentStep > step.number ? "bg-accent-primary" : "bg-slate-200"
+                              }`}
                           />
                         )}
                       </div>
@@ -261,7 +259,7 @@ export default function SetupWizard() {
                     <p className="text-sm text-slate-500">
                       Supadata is used to fetch YouTube video transcripts. Get your API key from{" "}
                       <a
-                        href="https://supadata.ai/?ref=devrico003"
+                        href="https://supadata.ai/"
                         target="_blank"
                         rel="noopener noreferrer"
                         className="text-accent-primary hover:underline"
@@ -378,7 +376,7 @@ export default function SetupWizard() {
                         </ul>
                         <p className="text-xs text-slate-400 mt-2">
                           Choose between <strong className="text-slate-600">Coding Plan</strong> (starting at $3/month) or <strong className="text-slate-600">API Credit Mode</strong>.{" "}
-                          <a href="https://z.ai/subscribe?ic=D7NHC27OHD" target="_blank" rel="noopener noreferrer" className="text-accent-primary hover:underline">
+                          <a href="https://z.ai/" target="_blank" rel="noopener noreferrer" className="text-accent-primary hover:underline">
                             Get your key at z.ai
                           </a>
                         </p>
